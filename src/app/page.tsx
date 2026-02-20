@@ -1,3 +1,4 @@
+"use client";
 //import Certifications from "@/components/sections/Certifications";
 import Experience from "@/components/sections/Experience";
 import Projects from "@/components/sections/Projects";
