@@ -38,4 +38,6 @@ import WaveLine from "../ui/WaveLine";
 //   );
 // };
 
-// export default Certifications;
+export default function Certifications() {
+  return null;
+}
