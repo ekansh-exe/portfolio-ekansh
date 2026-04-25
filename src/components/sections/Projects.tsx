@@ -8,62 +8,11 @@ import { cn } from "@/lib/utils";
 import WaveLine from "../ui/WaveLine";
 import Button from "@/components/ui/Button";
 import { Tooltip } from "../ui/Tooltip-card";
-
-import betrayal from "../../../public/projects/betrayal.png";
-import sam from "../../../public/projects/sam.png";
-import haritax from "../../../public/projects/haritax.png";
-import spotify from "../../../public/projects/spotify.png";
-import saferoad from "../../../public/projects/saferoad.png";
-
-const projects = [
-  {
-    title: "BetrayalNet",
-    description:
-      "Built a neural framework to detect deception in strategic multi-agent dialogue within Diplomacy using frozen BERT embeddings and psycholinguistic markers.",
-    techStack: ["Python", "BERT", "TensorFlow", "NLP"],
-    github: "https://github.com/aayush010904/BetrayalNet",
-    image: betrayal,
-  },
-  {
-    title: "SAM",
-    description:
-      "Developed a multimodal retail assistant for Walmart Sparkathon by building custom instruction datasets, designing React UI, and optimizing interaction workflows.",
-    techStack: ["React", "Python", "LLMs", "Multimodal AI"],
-    github: "https://github.com/codeitnav/Optium",
-    image: sam,
-  },
-  {
-    title: "HaritaX",
-    description:
-      "Designed a hybrid CNN–Transformer ensemble combining VGG16, ResNet50, ViT, and Swin features via a compact MLP classifier achieving 99.76% accuracy.",
-    techStack: ["TensorFlow", "CNN", "ViT", "Swin"],
-    github: "https://github.com/aayush010904/HaritaX",
-    image: haritax,
-  },
-  {
-  title: "SafeRoadAI",
-  description:
-    "Built a real-time road accident detection and alert system using YOLOv8 and OpenCV for automated incident recognition and notification.",
-  techStack: [
-    "YOLOv8",
-    "OpenCV",
-    "Python",
-    "Computer Vision"
-  ],
-  github: "https://github.com/aayush010904/SaferoadAI",
-  image: saferoad,
-},
-  {
-    title: "Spotify Hit Predictor",
-    description:
-      "Implemented a full ML pipeline for predicting song popularity using 40k+ tracks with feature engineering and tuned Random Forest achieving 74.22% accuracy.",
-    techStack: ["Python", "Pandas", "Random Forest"],
-    github: "https://github.com/ekansh-exe/spotify-hits-predictor",
-    image: spotify,
-  },
-];
+import { projects } from "@/data/projects";
 
 const projectTooltips: Record<string, string> = {
+  Navjaap: "Built this for my family, and it is one of my most personal projects.",
+  Navnote: "My first step into Go and terminal-first app design.",
   BetrayalNet: "Game theory meets NLP.",
   SAM: "Where my interest in AI and real-world systems came together.",
   HaritaX: "My most research-oriented ML work so far.",
@@ -101,15 +50,15 @@ const Projects = () => {
         </div>
 
         <div className="flex flex-wrap gap-4 mt-2">
-          <Button text="GitHub" href={project.github} />
+          {project.github && <Button text="GitHub" href={project.github} />}
+          {project.live && <Button text="Live Demo" href={project.live} />}
         </div>
       </div>
     );
 
+    // Wrap the description content with the Tooltip if text exists corresponding to the title.
     const description = tooltipText ? (
-      <Tooltip content={tooltipText}>
-        <span>{baseDescriptionContent}</span>
-      </Tooltip>
+      <Tooltip content={tooltipText}>{baseDescriptionContent}</Tooltip>
     ) : (
       baseDescriptionContent
     );
