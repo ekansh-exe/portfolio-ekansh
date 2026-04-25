@@ -55,15 +55,6 @@ export default function Hamburger() {
             Contact
           </Link>
 
-          <a
-            href="https://hashnode.com/@navya01"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setOpen(false)}
-            className="hover:opacity-70"
-          >
-            Blogs
-          </a>
         </div>
       )}
     </>
