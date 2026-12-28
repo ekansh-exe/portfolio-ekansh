@@ -18,6 +18,14 @@ export const projects: Project[] = [
     image: "/projects/navtailor.png",
   },
   {
+    title: "NavRadar",
+    description:
+      "A read-only terminal dashboard that shows which local Git repositories have uncommitted changes, take up the most disk space, or lack a README, license or .gitignore.",
+    techStack: ["Python", "Textual", "Typer", "CLI"],
+    github: "https://github.com/ekansh-exe/NavRadar",
+    image: "/projects/navradar.png",
+  },
+  {
     title: "Navjaap",
     description:
       "Built a simple and meaningful web app for my family to read daily mantras and keep track of their count in one place, with a clean interface focused on ease of use across all ages.",
