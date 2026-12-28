@@ -7,9 +7,58 @@ import WaveLine from "../ui/WaveLine";
 import apka from "../../../public/experience/apka.png";
 import ps from "../../../public/experience/ps.svg";
 import sd from "../../../public/experience/sd.png";
+import prl from "../../../public/experience/prl.png";
+import harvin from "../../../public/experience/harvin.png";
 
 const Experience = () => {
   const data = [
+    {
+      title: "2026",
+      content: (
+        <div className="flex flex-col gap-10">
+        <div className="flex flex-wrap gap-4">
+          <Image
+            src={harvin}
+            alt="Harvin.AI"
+            width={80}
+            height={80}
+            className="rounded-lg object-contain bg-white p-1 shadow-md w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24"
+          />
+          <div className="flex-1">
+            <h2 className="text-foreground text-sm sm:text-base md:text-lg font-bold">
+              Harvin.AI (formerly Thyleads) <br /> Software Development Engineer Intern
+            </h2>
+            <h3 className="text-foreground/70 text-xs sm:text-sm md:text-base">
+              Duration: September 2026 - November 2026
+            </h3>
+            <p className="text-foreground/80 text-xs sm:text-sm md:text-base mt-2 leading-relaxed">
+              Shipped a four-stage AI-powered pipeline that turns ideal customer profiles into scored companies and decision-maker contacts through a versioned REST API. Built Gemini-powered company scoring and a website traffic prediction model (0.76 cross-validated R²) on a labelled dataset of 498 companies.
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-wrap gap-4">
+          <Image
+            src={prl}
+            alt="Physical Research Laboratory"
+            width={80}
+            height={80}
+            className="rounded-lg object-contain bg-white p-1 shadow-md w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24"
+          />
+          <div className="flex-1">
+            <h2 className="text-foreground text-sm sm:text-base md:text-lg font-bold">
+              Physical Research Laboratory (ISRO) <br /> Summer Intern
+            </h2>
+            <h3 className="text-foreground/70 text-xs sm:text-sm md:text-base">
+              Duration: May 2026 - July 2026
+            </h3>
+            <p className="text-foreground/80 text-xs sm:text-sm md:text-base mt-2 leading-relaxed">
+              Benchmarked 11 classical and machine learning algorithms for X-ray detector signal denoising and pulse reconstruction. Optimized TensorFlow models with INT8 quantization and assessed their feasibility for radiation-tolerant FPGA deployment in satellite payloads.
+            </p>
+          </div>
+        </div>
+        </div>
+      ),
+    },
     {
       title: "2025",
       content: (
