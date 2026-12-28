@@ -11,6 +11,8 @@ import { Tooltip } from "../ui/Tooltip-card";
 import { projects } from "@/data/projects";
 
 const projectTooltips: Record<string, string> = {
+  NavTailor: "One profile, every job, zero fiction.",
+  NavRadar: "Every local repo at a glance, without touching any of them.",
   Navjaap: "Built this for my family, and it is one of my most personal projects.",
   Navnote: "My first step into Go and terminal-first app design.",
   BetrayalNet: "Game theory meets NLP.",
