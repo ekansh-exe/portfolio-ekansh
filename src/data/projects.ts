@@ -9,6 +9,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "NavTailor",
+    description:
+      "Built an AI resume tailoring platform that fits one master profile to any job description, with guardrails that check every LLM rewrite so no metric, tool or experience is made up.",
+    techStack: ["React", "Node.js", "Express", "MongoDB", "Gemini API"],
+    github: "https://github.com/ekansh-exe/NavTailor",
+    live: "https://navtailor.onrender.com/",
+    image: "/projects/navtailor.png",
+  },
+  {
     title: "Navjaap",
     description:
       "Built a simple and meaningful web app for my family to read daily mantras and keep track of their count in one place, with a clean interface focused on ease of use across all ages.",
